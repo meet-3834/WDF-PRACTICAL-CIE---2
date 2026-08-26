@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="hiiii.css">  
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>CHARUSAT Student Events</title>
+</head>
+<body>
+	<header>
+		<h1>CHARUSAT Student Events</h1>
+		<p>Student Event &amp; Help Desk</p>
+		<nav>
+			<ul>
+				<li><a href="#home">Home</a></li>
+				<li><a href="#events">Events</a></li>
+				<li><a href="#registration">Registration</a></li>
+				<li><a href="#faq">FAQ</a></li>
+				<li><a href="#contact">Contact</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<main id="home">
+		<section id="events">
+			<h2>Upcoming Events</h2>
+			<div class="event-list">
+				<article class="event-card">
+					<h3>Technical Seminar</h3>
+					<p><strong>Date:</strong> 25 August 2026</p>
+					<p><strong>Venue:</strong> Depstar </p>
+					<p>Learn about current technologies from industry experts.</p>
+					<button type="button" onclick="location.href='#registration'">Register Now</button>
+				</article>
+
+				<article class="event-card">
+					<h3>Hackathon</h3>
+					<p><strong>Date:</strong> 31 august 2026</p>
+					<p><strong>Venue:</strong>CSPIT </p>
+					<p>Build creative solutions and compete with student teams.</p>
+					<button type="button" onclick="location.href='#registration'">Register Now</button>
+				</article>
+
+				<article class="event-card">
+					<h3>Web Development Workshop</h3>
+					<p><strong>Date:</strong> 25 September 2026</p>
+					<p><strong>Venue:</strong> depstar</p>
+					<p>Practice the basics of building modern responsive websites.</p>
+					<button type="button" onclick="location.href='#registration'">Register Now</button>
+				</article>
+
+				<article class="event-card">
+					<h3>Project Exhibition</h3>
+					<p><strong>Date:</strong> 27 august 2026</p>
+					<p><strong>Venue:</strong>CSPIT </p>
+					<p>Explore innovative projects created by CHARUSAT students.</p>
+					<button type="button" onclick="location.href='#registration'">Register Now</button>
+				</article>
+			</div>
+		</section>
+
+		<section id="registration">
+			<h2>Event Registration</h2>
+			<form action="#registration" method="post">
+				<div class="form-group">
+					<label for="student-name">Student Name</label>
+					<input id="student-name" name="student-name" type="text" required>
+				</div>
+				<div class="form-group">
+					<label for="student-id">Student ID</label>
+					<input id="student-id" name="student-id" type="text" required>
+				</div>
+				<div class="form-group">
+					<label for="email">Email</label>
+					<input id="email" name="email" type="email" required>
+				</div>
+				<div class="form-group">
+					<label for="mobile">Mobile Number</label>
+					<input id="mobile" name="mobile" type="tel" required>
+				</div>
+				<div class="form-group">
+					<label for="event">Select Event</label>
+					<select id="event" name="event" required>
+						<option value="">Choose an event</option>
+						<option>Technical Seminar</option>
+						<option>Hackathon</option>
+						<option>Web Development Workshop</option>
+						<option>Project Exhibition</option>
+					</select>
+				</div>
+				<div class="form-group">
+					<span><strong>Gender</strong></span>
+					<div class="radio-group">
+						<label><input type="radio" name="gender" value="male"> Male</label>
+						<label><input type="radio" name="gender" value="female"> Female</label>
+						<label><input type="radio" name="gender" value="other"> Other</label>
+					</div>
+				</div>
+				<div class="form-actions">
+					<button type="submit">Register</button>
+					<button type="reset">Reset</button>
+				</div>
+			</form>
+		</section>
+
+		<section id="faq">
+			<h2>Frequently Asked Questions</h2>
+			<div class="faq-list">
+				<details>
+					<summary>How can I register for an event?</summary>
+					<p>Fill out the registration form above and click the Register button.</p>
+				</details>
+				<details>
+					<summary>Is event registration free?</summary>
+					<p>Yes, registration for these student events is free.</p>
+				</details>
+				<details>
+					<summary>Where will the event be conducted?</summary>
+					<p>The venue is listed on each event card above.</p>
+				</details>
+				<details>
+					<summary>Can I participate in more than one event?</summary>
+					<p>Yes, submit a separate registration for each event.</p>
+				</details>
+			</div>
+		</section>
+	</main>
+
+	<footer id="contact">
+		<p>&copy; 2026 Student Events</p>
+		<p><strong>CHARUSAT, Anand</strong></p>
+	</footer>
+</body>
+</html>
